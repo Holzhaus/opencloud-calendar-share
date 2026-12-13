@@ -52,7 +52,7 @@ Create `alice` and `bob` through the Graph API, then run the scripts with `OC=ht
 | `test/invitations-e2e.sh` | invitations: delivery, answers, moves, time zones, CalDAV-client invitations, clients dropping markers (31 checks) |
 | `web-extension`: `pnpm test:unit` | repeat rules and time zones (in Europe/Paris, across a DST change), tasks, moves and edit conflicts; no server |
 | `web-extension`: `pnpm test:integration` | iCalendar logic against the live server |
-| `web-extension/test/ui-*.mjs` | headless Chromium (playwright-core): calendar, editing edge cases, invitation dates, proposals, invitations, answer links, notifications, availability, design and auto-refresh |
+| `web-extension/test/ui-*.mjs` | headless Chromium (playwright-core): calendar, editing edge cases, invitation dates, proposals, invitations, answer links, notifications, availability, task lists, design and auto-refresh |
 
 ```sh
 TOKENS_FILE=tokens.env test/invitations-e2e.sh
